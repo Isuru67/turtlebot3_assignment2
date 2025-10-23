@@ -1,0 +1,32 @@
+[0.025s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/isuru/turtlebot3_ws/src/turtlebot3/turtlebot3_cartographer -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/isuru/turtlebot3_ws/install/turtlebot3_cartographer
+[0.065s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.650s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.920s] -- Configuring done (0.9s)
+[0.934s] -- Generating done (0.0s)
+[0.939s] -- Build files have been written to: /home/isuru/turtlebot3_ws/build/turtlebot3_cartographer
+[0.942s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/isuru/turtlebot3_ws/src/turtlebot3/turtlebot3_cartographer -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/isuru/turtlebot3_ws/install/turtlebot3_cartographer
+[0.943s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/turtlebot3_cartographer -- -j4 -l4
+[1.034s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/turtlebot3_cartographer -- -j4 -l4
+[1.034s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/turtlebot3_cartographer
+[1.050s] -- Install configuration: ""
+[1.050s] -- Execute custom install script
+[1.051s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/config/turtlebot3_lds_2d.lua
+[1.052s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/launch/cartographer.launch.py
+[1.052s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/launch/occupancy_grid.launch.py
+[1.053s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/rviz/tb3_cartographer.rviz
+[1.053s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/ament_index/resource_index/package_run_dependencies/turtlebot3_cartographer
+[1.053s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/ament_index/resource_index/parent_prefix_path/turtlebot3_cartographer
+[1.053s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/environment/ament_prefix_path.sh
+[1.053s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/environment/ament_prefix_path.dsv
+[1.054s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/environment/path.sh
+[1.054s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/environment/path.dsv
+[1.054s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/local_setup.bash
+[1.054s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/local_setup.sh
+[1.054s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/local_setup.zsh
+[1.054s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/local_setup.dsv
+[1.054s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/package.dsv
+[1.068s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/ament_index/resource_index/packages/turtlebot3_cartographer
+[1.068s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/cmake/turtlebot3_cartographerConfig.cmake
+[1.068s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/cmake/turtlebot3_cartographerConfig-version.cmake
+[1.068s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/package.xml
+[1.072s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/turtlebot3_cartographer

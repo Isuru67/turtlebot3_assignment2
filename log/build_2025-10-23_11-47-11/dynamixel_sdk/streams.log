@@ -1,0 +1,93 @@
+[0.043s] Invoking command in '/home/isuru/turtlebot3_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/isuru/turtlebot3_ws/src/DynamixelSDK/ros/dynamixel_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/isuru/turtlebot3_ws/install/dynamixel_sdk
+[0.079s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.661s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.084s] -- Configuring done (1.0s)
+[1.112s] -- Generating done (0.0s)
+[1.125s] -- Build files have been written to: /home/isuru/turtlebot3_ws/build/dynamixel_sdk
+[1.156s] Invoked command in '/home/isuru/turtlebot3_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/isuru/turtlebot3_ws/src/DynamixelSDK/ros/dynamixel_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/isuru/turtlebot3_ws/install/dynamixel_sdk
+[1.156s] Invoking command in '/home/isuru/turtlebot3_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/dynamixel_sdk -- -j4 -l4
+[1.329s] [100%] Built target dynamixel_sdk
+[1.389s] [100%] Built target ament_cmake_python_symlink_dynamixel_sdk
+[1.890s] running egg_info
+[1.927s] writing dynamixel_sdk.egg-info/PKG-INFO
+[1.927s] writing dependency_links to dynamixel_sdk.egg-info/dependency_links.txt
+[1.927s] writing top-level names to dynamixel_sdk.egg-info/top_level.txt
+[2.013s] reading manifest file 'dynamixel_sdk.egg-info/SOURCES.txt'
+[2.014s] writing manifest file 'dynamixel_sdk.egg-info/SOURCES.txt'
+[2.058s] [100%] Built target ament_cmake_python_build_dynamixel_sdk_egg
+[2.086s] Invoked command in '/home/isuru/turtlebot3_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/dynamixel_sdk -- -j4 -l4
+[2.087s] Invoking command in '/home/isuru/turtlebot3_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/dynamixel_sdk
+[2.113s] -- Install configuration: ""
+[2.114s] -- Execute custom install script
+[2.118s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/dynamixel_sdk.h
+[2.120s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_bulk_read.h
+[2.120s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_bulk_write.h
+[2.120s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_fast_bulk_read.h
+[2.120s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_fast_sync_read.h
+[2.121s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_handler.h
+[2.121s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_sync_read.h
+[2.123s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_sync_write.h
+[2.123s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/packet_handler.h
+[2.123s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler.h
+[2.123s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_arduino.h
+[2.123s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_linux.h
+[2.126s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_mac.h
+[2.126s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_windows.h
+[2.127s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/protocol1_packet_handler.h
+[2.127s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/include//dynamixel_sdk/protocol2_packet_handler.h
+[2.127s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/pythonpath.sh
+[2.127s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/pythonpath.dsv
+[2.129s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk-3.8.4-py3.12.egg-info/PKG-INFO
+[2.129s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk-3.8.4-py3.12.egg-info/SOURCES.txt
+[2.129s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk-3.8.4-py3.12.egg-info/dependency_links.txt
+[2.129s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk-3.8.4-py3.12.egg-info/top_level.txt
+[2.131s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/__init__.py
+[2.131s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_bulk_read.cpp
+[2.136s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_bulk_read.py
+[2.136s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_bulk_write.cpp
+[2.136s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_bulk_write.py
+[2.136s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_fast_bulk_read.cpp
+[2.136s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_fast_sync_read.cpp
+[2.136s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_handler.cpp
+[2.136s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_sync_read.cpp
+[2.136s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_sync_read.py
+[2.137s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_sync_write.cpp
+[2.137s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/group_sync_write.py
+[2.137s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/packet_handler.cpp
+[2.139s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/packet_handler.py
+[2.139s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/port_handler.cpp
+[2.139s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/port_handler.py
+[2.139s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/port_handler_arduino.cpp
+[2.139s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/port_handler_linux.cpp
+[2.139s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/port_handler_mac.cpp
+[2.140s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/port_handler_windows.cpp
+[2.140s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/protocol1_packet_handler.cpp
+[2.141s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/protocol1_packet_handler.py
+[2.142s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/protocol2_packet_handler.cpp
+[2.146s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/protocol2_packet_handler.py
+[2.146s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk/robotis_def.py
+[2.146s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/library_path.sh
+[2.147s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/library_path.dsv
+[2.147s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/ament_index/resource_index/package_run_dependencies/dynamixel_sdk
+[2.147s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/ament_index/resource_index/parent_prefix_path/dynamixel_sdk
+[2.147s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/ament_prefix_path.sh
+[2.147s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/ament_prefix_path.dsv
+[2.147s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/path.sh
+[2.147s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/path.dsv
+[2.150s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.bash
+[2.150s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.sh
+[2.150s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.zsh
+[2.151s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.dsv
+[2.151s] -- Symlinking: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.dsv
+[2.181s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/ament_index/resource_index/packages/dynamixel_sdk
+[2.184s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/ament_cmake_export_targets-extras.cmake
+[2.184s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.184s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/ament_cmake_export_libraries-extras.cmake
+[2.184s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/dynamixel_sdkConfig.cmake
+[2.185s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/dynamixel_sdkConfig-version.cmake
+[2.185s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.xml
+[2.188s] -- Up-to-date: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/libdynamixel_sdk.so
+[2.246s] Listing '/home/isuru/turtlebot3_ws/install/dynamixel_sdk/lib/python3.12/site-packages/dynamixel_sdk'...
+[2.249s] -- Up-to-date: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/dynamixel_sdkExport.cmake
+[2.249s] -- Up-to-date: /home/isuru/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/dynamixel_sdkExport-noconfig.cmake
+[2.254s] Invoked command in '/home/isuru/turtlebot3_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/dynamixel_sdk

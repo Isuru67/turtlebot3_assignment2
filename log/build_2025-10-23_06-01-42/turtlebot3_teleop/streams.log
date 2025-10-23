@@ -1,0 +1,24 @@
+[3.356s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/isuru/turtlebot3_ws/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/isuru/turtlebot3_ws/build/turtlebot3_teleop/build --no-deps symlink_data
+[4.529s] running develop
+[5.533s] running egg_info
+[5.533s] creating turtlebot3_teleop.egg-info
+[5.606s] writing turtlebot3_teleop.egg-info/PKG-INFO
+[5.613s] writing dependency_links to turtlebot3_teleop.egg-info/dependency_links.txt
+[5.613s] writing entry points to turtlebot3_teleop.egg-info/entry_points.txt
+[5.613s] writing requirements to turtlebot3_teleop.egg-info/requires.txt
+[5.613s] writing top-level names to turtlebot3_teleop.egg-info/top_level.txt
+[5.613s] writing manifest file 'turtlebot3_teleop.egg-info/SOURCES.txt'
+[5.752s] reading manifest file 'turtlebot3_teleop.egg-info/SOURCES.txt'
+[5.753s] writing manifest file 'turtlebot3_teleop.egg-info/SOURCES.txt'
+[5.835s] running build_ext
+[5.835s] Creating /home/isuru/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3-teleop.egg-link (link to .)
+[5.839s] Installing teleop_keyboard script to /home/isuru/turtlebot3_ws/install/turtlebot3_teleop/lib/turtlebot3_teleop
+[5.839s] 
+[5.839s] Installed /home/isuru/turtlebot3_ws/build/turtlebot3_teleop
+[5.839s] running symlink_data
+[5.839s] creating /home/isuru/turtlebot3_ws/install/turtlebot3_teleop/share/ament_index
+[5.839s] creating /home/isuru/turtlebot3_ws/install/turtlebot3_teleop/share/ament_index/resource_index
+[5.839s] creating /home/isuru/turtlebot3_ws/install/turtlebot3_teleop/share/ament_index/resource_index/packages
+[5.842s] symbolically linking /home/isuru/turtlebot3_ws/build/turtlebot3_teleop/resource/turtlebot3_teleop -> /home/isuru/turtlebot3_ws/install/turtlebot3_teleop/share/ament_index/resource_index/packages
+[5.842s] symbolically linking /home/isuru/turtlebot3_ws/build/turtlebot3_teleop/package.xml -> /home/isuru/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop
+[5.968s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/isuru/turtlebot3_ws/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/isuru/turtlebot3_ws/build/turtlebot3_teleop/build --no-deps symlink_data

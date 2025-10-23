@@ -1,0 +1,23 @@
+[0.039s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/turtlebot3_maze -- -j4 -l4
+[0.139s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/turtlebot3_maze -- -j4 -l4
+[0.141s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/turtlebot3_maze
+[0.175s] -- Install configuration: ""
+[0.178s] -- Execute custom install script
+[0.180s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/launch/maze_world.launch.py
+[0.180s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/world/maze.world
+[0.182s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/ament_index/resource_index/package_run_dependencies/turtlebot3_maze
+[0.184s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/ament_index/resource_index/parent_prefix_path/turtlebot3_maze
+[0.185s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/environment/ament_prefix_path.sh
+[0.185s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/environment/ament_prefix_path.dsv
+[0.188s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/environment/path.sh
+[0.188s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/environment/path.dsv
+[0.188s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/local_setup.bash
+[0.189s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/local_setup.sh
+[0.189s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/local_setup.zsh
+[0.189s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/local_setup.dsv
+[0.191s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/package.dsv
+[0.229s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/ament_index/resource_index/packages/turtlebot3_maze
+[0.230s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/cmake/turtlebot3_mazeConfig.cmake
+[0.231s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/cmake/turtlebot3_mazeConfig-version.cmake
+[0.232s] -- Up-to-date symlink: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/package.xml
+[0.237s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/turtlebot3_maze

@@ -1,0 +1,58 @@
+[0.105s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/isuru/turtlebot3_ws/src/turtlebot3/turtlebot3_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/isuru/turtlebot3_ws/install/turtlebot3_description
+[0.866s] -- The C compiler identification is GNU 13.3.0
+[1.347s] -- The CXX compiler identification is GNU 13.3.0
+[1.385s] -- Detecting C compiler ABI info
+[1.602s] -- Detecting C compiler ABI info - done
+[1.615s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.615s] -- Detecting C compile features
+[1.615s] -- Detecting C compile features - done
+[1.632s] -- Detecting CXX compiler ABI info
+[1.842s] -- Detecting CXX compiler ABI info - done
+[1.854s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.854s] -- Detecting CXX compile features
+[1.857s] -- Detecting CXX compile features - done
+[1.866s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.132s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.338s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.457s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[2.595s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[2.774s] -- Configuring done (2.5s)
+[2.782s] -- Generating done (0.0s)
+[2.784s] -- Build files have been written to: /home/isuru/turtlebot3_ws/build/turtlebot3_description
+[2.794s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/isuru/turtlebot3_ws/src/turtlebot3/turtlebot3_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/isuru/turtlebot3_ws/install/turtlebot3_description
+[2.795s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/turtlebot3_description -- -j4 -l4
+[2.860s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/turtlebot3_description -- -j4 -l4
+[2.875s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/turtlebot3_description
+[2.897s] -- Install configuration: ""
+[2.899s] -- Execute custom install script
+[2.906s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/bases/burger_base.stl
+[2.938s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/bases/waffle_base.stl
+[2.962s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/bases/waffle_pi_base.stl
+[2.986s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/sensors/astra.dae
+[3.009s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/sensors/astra.jpg
+[3.020s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/sensors/lds.stl
+[3.037s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/sensors/r200.dae
+[3.052s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/sensors/r200.jpg
+[3.069s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/wheels/left_tire.stl
+[3.089s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/meshes/wheels/right_tire.stl
+[3.103s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/rviz/model.rviz
+[3.120s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/urdf/common_properties.urdf
+[3.153s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/urdf/turtlebot3_burger.urdf
+[3.229s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/urdf/turtlebot3_waffle.urdf
+[3.300s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/urdf/turtlebot3_waffle_pi.urdf
+[3.360s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/ament_index/resource_index/package_run_dependencies/turtlebot3_description
+[3.414s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/ament_index/resource_index/parent_prefix_path/turtlebot3_description
+[3.475s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/environment/ament_prefix_path.sh
+[3.516s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/environment/ament_prefix_path.dsv
+[3.543s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/environment/path.sh
+[3.578s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/environment/path.dsv
+[3.614s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/local_setup.bash
+[3.642s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/local_setup.sh
+[3.676s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/local_setup.zsh
+[3.710s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/local_setup.dsv
+[3.740s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.dsv
+[3.776s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/ament_index/resource_index/packages/turtlebot3_description
+[3.832s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/cmake/turtlebot3_descriptionConfig.cmake
+[3.862s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/cmake/turtlebot3_descriptionConfig-version.cmake
+[3.900s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.xml
+[3.934s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/turtlebot3_description

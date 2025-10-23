@@ -1,0 +1,49 @@
+[0.031s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/isuru/turtlebot3_ws/src/turtlebot3_maze -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/isuru/turtlebot3_ws/install/turtlebot3_maze
+[0.288s] -- The C compiler identification is GNU 13.3.0
+[0.565s] -- The CXX compiler identification is GNU 13.3.0
+[0.651s] -- Detecting C compiler ABI info
+[1.092s] -- Detecting C compiler ABI info - done
+[1.129s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.129s] -- Detecting C compile features
+[1.133s] -- Detecting C compile features - done
+[1.172s] -- Detecting CXX compiler ABI info
+[1.533s] -- Detecting CXX compiler ABI info - done
+[1.553s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.556s] -- Detecting CXX compile features
+[1.558s] -- Detecting CXX compile features - done
+[1.572s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.920s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.087s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.289s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.620s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.620s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.627s] -- Added test 'lint_cmake' to check CMake code style
+[2.630s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.644s] -- Added test 'xmllint' to check XML markup files
+[2.650s] -- Configuring done (2.6s)
+[2.660s] -- Generating done (0.0s)
+[2.668s] -- Build files have been written to: /home/isuru/turtlebot3_ws/build/turtlebot3_maze
+[2.676s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/isuru/turtlebot3_ws/src/turtlebot3_maze -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/isuru/turtlebot3_ws/install/turtlebot3_maze
+[2.676s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/turtlebot3_maze -- -j4 -l4
+[2.811s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/isuru/turtlebot3_ws/build/turtlebot3_maze -- -j4 -l4
+[2.812s] Invoking command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/turtlebot3_maze
+[2.849s] -- Install configuration: ""
+[2.849s] -- Execute custom install script
+[2.849s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/launch/maze_world.launch.py
+[2.883s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/world/maze.world
+[2.909s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/ament_index/resource_index/package_run_dependencies/turtlebot3_maze
+[2.933s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/ament_index/resource_index/parent_prefix_path/turtlebot3_maze
+[2.987s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/environment/ament_prefix_path.sh
+[3.022s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/environment/ament_prefix_path.dsv
+[3.072s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/environment/path.sh
+[3.116s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/environment/path.dsv
+[3.160s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/local_setup.bash
+[3.207s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/local_setup.sh
+[3.262s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/local_setup.zsh
+[3.288s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/local_setup.dsv
+[3.320s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/package.dsv
+[3.353s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/ament_index/resource_index/packages/turtlebot3_maze
+[3.384s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/cmake/turtlebot3_mazeConfig.cmake
+[3.436s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/cmake/turtlebot3_mazeConfig-version.cmake
+[3.471s] -- Symlinking: /home/isuru/turtlebot3_ws/install/turtlebot3_maze/share/turtlebot3_maze/package.xml
+[3.517s] Invoked command in '/home/isuru/turtlebot3_ws/build/turtlebot3_maze' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/isuru/turtlebot3_ws/install/turtlebot3_teleop:/home/isuru/turtlebot3_ws/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/isuru/turtlebot3_ws/build/turtlebot3_maze
